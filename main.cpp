@@ -25,8 +25,9 @@ int main()
     dsptr->print();
 
     std::unique_ptr<student> up{std::make_unique<studentUni>("Kim", 1234567, 80, "Korean")}; //스마트 포인터
+    //make_unique->unique_ptr 객체를 생성해 주는 함수
     up->print();
-    std::cout << std::endl;
+    std::cout << std::endl; 
 
     std::vector<student> v1;
     v1.push_back(su);
@@ -55,4 +56,3 @@ int main()
 
     return 0;
 }
-
